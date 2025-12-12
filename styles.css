@@ -799,9 +799,11 @@ font-weight: lighter;
         height: 40%;
     }
 
-    .section-5{
+    .section-5 p{
         margin: auto;
+        margin-top: 15px;
     }
     
 }
+
 
